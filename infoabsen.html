@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Status Absensi</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 30px;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+            color: #1e293b;
+        }
+
+        .semester {
+            color: #64748b;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        .stat-box {
+            flex: 1;
+            margin: 0 10px;
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 14px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-box h2 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .stat-box p {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: #64748b;
+        }
+
+        .hadir h2 { color: #16a34a; }
+        .izin h2 { color: #eab308; }
+        .alfa h2 { color: #dc2626; }
+
+        .progress-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 12px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 87%;
+            height: 100%;
+            background: linear-gradient(90deg, #16a34a, #22c55e);
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 18px;
+            background: #1e293b;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 13px;
+        }
+
+        .back-btn:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Status Kehadiran</h1>
+    <div class="semester">Semester Genap 2025</div>
+
+    <div class="card">
+
+        <div class="stats">
+            <div class="stat-box hadir">
+                <h2>20</h2>
+                <p>Hadir</p>
+            </div>
+
+            <div class="stat-box izin">
+                <h2>2</h2>
+                <p>Izin</p>
+            </div>
+
+            <div class="stat-box alfa">
+                <h2>1</h2>
+                <p>Alfa</p>
+            </div>
+        </div>
+
+       
+    <a href="dashboardsiswa.html" class="back-btn">← Kembali ke Dashboard</a>
+
+</div>
+
+</body>
+</html>

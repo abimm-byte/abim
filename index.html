@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 8 Malang - Sistem Absensi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Reset sederhana */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            max-width: 400px;
+        }
+
+        .logo {
+            width: 120px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #b71c1c; /* merah gelap */
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px 0;
+            margin: 12px 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .btn-guru {
+            background-color: #d32f2f;
+        }
+
+        .btn-guru:hover {
+            background-color: #b71c1c;
+        }
+
+        .btn-siswa {
+            background-color: #ef5350;
+        }
+
+        .btn-siswa:hover {
+            background-color: #e53935;
+        }
+
+        .btn-admin {
+            background-color: #4caf50; /* hijau agar beda */
+        }
+
+        .btn-admin:hover {
+            background-color: #388e3c;
+        }
+
+        p {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="assets/image/logo.png" alt="Logo SMKN 8 Malang" class="logo">
+        <h1>Sistem Manajemen Absensi</h1>
+
+        <a href="guru/login.html" class="btn btn-guru">Masuk sebagai Guru</a>
+        <a href="siswa/login.html" class="btn btn-siswa">Masuk sebagai Siswa</a>
+        <a href="admin/login.html" class="btn btn-admin">Masuk sebagai Admin</a>
+
+        <p>SMKN 8 Malang &copy; 2026</p>
+    </div>
+</body>
+</html>

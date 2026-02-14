@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Materi Pembelajaran</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #f5f6fa, #eef1f5);
+        }
+
+        header {
+            background: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 45px;
+            margin-right: 12px;
+        }
+
+        .logo h1 {
+            font-size: 18px;
+            color: #d50000;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #d50000;
+        }
+
+        .container {
+            padding: 50px;
+        }
+
+        .title {
+            margin-bottom: 30px;
+        }
+
+        .title h2 {
+            margin: 0;
+            color: #333;
+        }
+
+        .subjects {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .subject-card {
+            background: white;
+            padding: 35px;
+            width: 260px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .subject-card h3 {
+            margin-top: 0;
+            color: #d50000;
+        }
+
+        .subject-card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #d50000, #ff5252);
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="../assets/image/logo.png" alt="Logo">
+        <h1>Sistem Manajemen Absensi</h1>
+    </div>
+
+    <nav>
+        <a href="dashboardsiswa.html">Dashboard</a>
+        <a href="../index.html">Home</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="title">
+        <h2>Materi Pembelajaran</h2>
+        <p>Pilih mata pelajaran untuk melihat materi yang tersedia.</p>
+    </div>
+
+    <div class="subjects">
+
+        <div class="subject-card">
+            <h3>Bahasa Jawa</h3>
+            <p>Materi tentang unggah-ungguh basa, aksara Jawa, dan tembang.</p>
+            <a href="bahasa-jawa.html" class="btn">Lihat Materi</a>
+
+        </div>
+
+        <div class="subject-card">
+            <h3>Bahasa Indonesia</h3>
+            <p>Materi teks narasi, eksposisi, puisi, dan kaidah kebahasaan.</p>
+             <a href="bahasa-indonesia.html" class="btn">Lihat Materi</a>
+
+        </div>
+
+        <div class="subject-card">
+            <h3>Seni Budaya</h3>
+            <p>Materi seni rupa, musik tradisional, tari, dan teater.</p>
+             <a href="seni-budaya.html" class="btn">Lihat Materi</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    &copy;Smkn 8 Malang
+</footer>
+
+</body>
+</html>

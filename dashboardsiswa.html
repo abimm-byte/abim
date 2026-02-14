@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Siswa</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #f5f6fa, #eef1f5);
+        }
+
+        /* HEADER */
+        header {
+            background: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 45px;
+            margin-right: 12px;
+        }
+
+        .logo h1 {
+            font-size: 18px;
+            color: #d50000;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #d50000;
+        }
+
+        /* CONTENT */
+        .container {
+            padding: 50px;
+        }
+
+        .welcome {
+            margin-bottom: 30px;
+        }
+
+        .welcome h2 {
+            margin: 0;
+            color: #333;
+        }
+
+        .welcome p {
+            color: #777;
+        }
+
+        /* STATISTICS */
+        .stats {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-box {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .stat-box h3 {
+            margin: 0;
+            font-size: 22px;
+            color: #d50000;
+        }
+
+        .stat-box p {
+            margin: 5px 0 0;
+            font-size: 13px;
+            color: #777;
+        }
+
+        /* MENU CARDS */
+        .menu {
+            display: flex;
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 16px;
+            flex: 1;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #d50000;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #d50000, #ff5252);
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="../assets/image/logo.png" alt="Logo">
+        <h1>Sistem Manajemen Absensi</h1>
+    </div>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="welcome">
+        <h2>Halo, Siswa 👋</h2>
+        <p>Kelola pembelajaran dan pantau kehadiranmu dengan mudah.</p>
+    </div>
+
+
+    <!-- Menu -->
+    <div class="menu">
+
+        <div class="card">
+            <h3>📚 Materi</h3>
+            <p>Akses materi pembelajaran dari guru sesuai jadwal kelas.</p>
+            <a href="materi.html" class="btn">Lihat Materi</a>
+        </div>
+
+        <div class="card">
+            <h3>📊 Status Absen</h3>
+            <p>Lihat riwayat dan detail kehadiran harian kamu.</p>
+            <a href="infoabsen.html" class="btn">Lihat Absen</a>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    &copy;Smkn 8 Malnag
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Materi - SMKN 8 Malang</title>
+<link rel="stylesheet" href="../css/dashboard.css">
+<style>
+    body {
+        margin:0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(120deg, #f8f8f8, #ffe5e5);
+        display:flex;
+        min-height:100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        width: 220px;
+        background-color: #b71c1c;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        padding: 20px 5px; /* vertical 20px, kiri-kanan 5px supaya mepet kiri */
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+    }
+    .sidebar .logo-container {
+        text-align:center;
+        margin-bottom:15px;
+    }
+    .sidebar .logo-container img {
+        width:90px;
+        border-radius:10px;
+    }
+    .sidebar .school-name {
+        text-align:center;
+        font-weight:bold;
+        font-size:16px;
+        margin-bottom:20px;
+    }
+    .sidebar a {
+        color:#fff;
+        text-decoration:none;
+        padding:12px 10px;
+        border-radius:8px;
+        margin-bottom:10px;
+        display:block;
+        transition:0.3s;
+    }
+    .sidebar a:hover { background-color:#d32f2f; }
+    .logout-btn {
+        margin-top:auto;
+        padding:12px;
+        text-align:center;
+        background-color:#d32f2f;
+        border-radius:8px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+    .logout-btn:hover { background-color:#b71c1c; }
+
+    /* Main content */
+    .main-content {
+        margin-left:220px; /* supaya tidak tertutup sidebar */
+        padding:40px;
+        flex:1;
+        display:flex; 
+        justify-content:center; 
+        align-items:center;
+    }
+
+    .upload-card {
+        background:#fff; padding:40px; border-radius:20px;
+        box-shadow:0 15px 40px rgba(0,0,0,0.2);
+        max-width:500px; width:100%; text-align:center;
+    }
+    .upload-card h2 {
+        color:#b71c1c; margin-bottom:25px; font-size:24px;
+    }
+    .upload-card input[type="text"], .file-input-container input[type="file"] {
+        width:100%; padding:12px; border-radius:10px; border:1px solid #ccc; margin-bottom:20px;
+    }
+    .btn-upload {
+        padding:12px 25px; border:none; border-radius:10px;
+        background-color:#d32f2f; color:#fff; font-size:16px; cursor:pointer; transition:0.3s;
+    }
+    .btn-upload:hover { background-color:#b71c1c; }
+    .msg { margin-top:15px; font-size:14px; display:none; border-radius:8px; padding:10px;}
+    .success-msg { background:#e8f5e9; color:#2e7d32; }
+    .error-msg { background:#ffebee; color:#c62828; }
+
+    @media(max-width:768px){
+        .sidebar {
+            width:100%;
+            flex-direction:row;
+            overflow-x:auto;
+            position:relative;
+            height:auto;
+        }
+        .sidebar a { flex:1; text-align:center; margin-right:10px; }
+        .main-content { margin-left:0; padding:20px; }
+    }
+</style>
+</head>
+<body>
+<div class="sidebar">
+    <div class="logo-container">
+        <img src="../assets/image/logo.png" alt="Logo SMKN 8 Malang">
+    </div>
+    <div class="school-name">SMKN 8 Malang</div>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="upload-materi.html">Upload Materi</a>
+    <a href="daftar-siswa.html">Daftar Siswa</a>
+    <a href="#">Absensi Siswa</a>
+    <div class="logout-btn" onclick="logout()">Logout</div>
+</div>
+
+<div class="main-content">
+    <div class="upload-card">
+        <h2>Upload Materi</h2>
+        <form id="materiForm">
+            <input type="text" id="judul" placeholder="Judul Materi" required>
+            <div class="file-input-container">
+                <input type="file" id="fileMateri" accept=".pdf" required>
+            </div>
+            <button type="submit" class="btn-upload">Upload</button>
+            <div class="msg success-msg" id="successMsg">Materi berhasil diupload!</div>
+            <div class="msg error-msg" id="errorMsg">File harus format PDF!</div>
+        </form>
+    </div>
+</div>
+
+<script>
+function logout() {
+    if(confirm("Apakah Anda yakin ingin logout?")) {
+        window.location.href = "../index.html";
+    }
+}
+
+const materiForm = document.getElementById('materiForm');
+const successMsg = document.getElementById('successMsg');
+const errorMsg = document.getElementById('errorMsg');
+
+materiForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    const fileInput = document.getElementById('fileMateri');
+    const file = fileInput.files[0];
+    if(file && file.type === 'application/pdf'){
+        successMsg.style.display = 'block';
+        errorMsg.style.display = 'none';
+        materiForm.reset();
+    } else {
+        successMsg.style.display = 'none';
+        errorMsg.style.display = 'block';
+    }
+});
+</script>
+</body>
+</html>
